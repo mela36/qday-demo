@@ -18,6 +18,10 @@ curl -s https://api-testnet.qore.host/cosmos/tx/v1beta1/txs/DD89AFBB531F944E60B0
 
 What this shows: the transaction carries both a classical secp256k1 signature and a post-quantum ML-DSA-87 signature, and the validators verified both.
 
+## Try it in the browser: Hybrid Inspector
+
+`apps/hybrid-inspector/` is a React app (Workshop 1 example `03-hybrid-inspector`, Apache-2.0) that connects QoreX, sends a hybrid-signed QOR transaction with a memo, and verifies any diana transaction hash on chain. It opens with our verified hybrid transaction above pre-filled. Run it with `cd apps/hybrid-inspector && pnpm install && pnpm dev` (needs QoreX to connect; the verify box works without a wallet).
+
 # QoreChain Hardhat starter
 
 A [Hardhat 3](https://hardhat.org) project for the QoreChain EVM, using the
